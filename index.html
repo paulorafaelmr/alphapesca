@@ -30,8 +30,8 @@
     body {
       min-height: 100vh;
       background:
-        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)),
-        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+        linear-gradient(rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.78)),
+        url("https://images.unsplash.com/photo-1541742425281-c1d3fc8aff96?auto=format&fit=crop&w=1600&q=80");
       background-size: cover;
       background-position: center;
       display: flex;
@@ -43,36 +43,52 @@
     }
 
     .box {
-      max-width: 620px;
-      padding: 40px 25px;
-      border-radius: 22px;
-      background: rgba(0, 0, 0, 0.45);
+      max-width: 650px;
+      padding: 42px 26px;
+      border-radius: 24px;
+      background: rgba(0, 0, 0, 0.5);
       backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
     }
 
     .tag {
       display: inline-block;
       margin-bottom: 18px;
-      padding: 8px 16px;
+      padding: 9px 18px;
       border-radius: 50px;
-      background: rgba(0, 180, 90, 0.2);
-      color: #6dff9b;
+      background: rgba(0, 180, 90, 0.22);
+      color: #78ff9f;
       font-weight: bold;
       font-size: 14px;
     }
 
     h1 {
       font-size: 42px;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
       line-height: 1.1;
     }
 
     p {
       font-size: 20px;
-      line-height: 1.5;
-      margin-bottom: 30px;
+      line-height: 1.45;
+      margin-bottom: 26px;
       color: #f1f1f1;
+    }
+
+    .benefits {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 30px;
+      text-align: left;
+      font-size: 17px;
+    }
+
+    .benefits div {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 13px 15px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
     }
 
     .btn {
@@ -107,17 +123,26 @@
     }
 
     @media (max-width: 600px) {
+      .box {
+        padding: 34px 20px;
+      }
+
       h1 {
-        font-size: 34px;
+        font-size: 33px;
       }
 
       p {
-        font-size: 18px;
+        font-size: 17px;
+      }
+
+      .benefits {
+        font-size: 15px;
       }
 
       .btn {
         width: 100%;
-        font-size: 18px;
+        font-size: 17px;
+        padding: 17px 22px;
       }
     }
   </style>
@@ -125,25 +150,31 @@
 
 <body>
   <div class="box">
-    <span class="tag">Grupo exclusivo para quem ama pesca</span>
+    <span class="tag">🎣 Grupo exclusivo Alpha Pesca</span>
 
-    <h1>Alpha Pesca</h1>
+    <h1>Entre antes e pesque as melhores oportunidades</h1>
 
     <p>
-      Entre no nosso grupo exclusivo e acompanhe oportunidades para conquistar
-      produtos de pesca de qualidade pagando pouco.
+      Produtos de pesca, novidades, rifas e ofertas para quem vive a pescaria de verdade.
     </p>
+
+    <div class="benefits">
+      <div>✅ Produtos de pesca de qualidade</div>
+      <div>✅ Rifas e oportunidades exclusivas</div>
+      <div>✅ Avisos antecipados no grupo</div>
+      <div>✅ Quem entra antes, escolhe antes</div>
+    </div>
 
     <a 
       class="btn" 
       href="LINK_DO_GRUPO_AQUI" 
       onclick="fbq('track', 'Lead');"
     >
-      Entrar no grupo agora
+      Clique aqui para entrar no grupo
     </a>
 
     <div class="small">
-      Vagas e oportunidades liberadas primeiro no grupo.
+      As melhores oportunidades acabam rápido. Entre agora.
     </div>
   </div>
 </body>
